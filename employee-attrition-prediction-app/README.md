@@ -1,4 +1,4 @@
-# Universal Employee Attrition Prediction
+# Employee Attrition Prediction
 
 A production-ready, **schema-agnostic** HR analytics and machine learning web application built with **Streamlit**, **scikit-learn**, **imbalanced-learn (SMOTE)**, **XGBoost**, and **Plotly**.
 
